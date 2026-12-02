@@ -2,7 +2,7 @@
   "schema_version": 2,
   "repo": "bilancio-pubblico",
   "source_repo": "dataciviclab/bilancio-pubblico",
-  "updated_at": "2026-11-25",
+  "updated_at": "2026-12-02",
   "gcs": {
     "clean": "year",
     "prefix": "bilancio-pubblico/"
@@ -330,7 +330,7 @@
         "bdap_dlb_entrate_articolo__mart_variazione_articolo"
       ],
       "last_run": {
-        "at": "2026-11-25T09:41:54.826590+00:00",
+        "at": "2026-12-02T18:58:34.119344+00:00",
         "year": 2027,
         "status": "SUCCESS"
       }
@@ -717,7 +717,7 @@
         "bdap_dlb_spese_capitolo__mart_manovra_capitolo"
       ],
       "last_run": {
-        "at": "2026-11-25T09:44:40.550161+00:00",
+        "at": "2026-12-02T18:59:47.535000+00:00",
         "year": 2027,
         "status": "SUCCESS"
       }
@@ -799,7 +799,7 @@
         "bdap_dlb_spese_serie__mart_dlb_spese_amministrazione"
       ],
       "last_run": {
-        "at": "2026-11-25T09:44:50.949764+00:00",
+        "at": "2026-12-02T18:59:59.183909+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -887,7 +887,7 @@
         "bdap_entrate_stato__mart_trend_tributarie"
       ],
       "last_run": {
-        "at": "2026-11-25T09:45:03.189617+00:00",
+        "at": "2026-12-02T19:00:11.260898+00:00",
         "year": 2025,
         "status": "SUCCESS"
       }
@@ -1043,7 +1043,7 @@
         "bdap_lb_spese_missione__mart_lb_vs_rendiconto"
       ],
       "last_run": {
-        "at": "2026-11-25T09:46:29.466254+00:00",
+        "at": "2026-12-02T19:01:44.034590+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1125,7 +1125,7 @@
         "bdap_lb_spese_serie__mart_lb_spese_amministrazione"
       ],
       "last_run": {
-        "at": "2026-11-25T09:46:43.645826+00:00",
+        "at": "2026-12-02T19:02:01.698917+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1189,7 +1189,7 @@
         "bdap_ni_amministrazioni__mart_amministrazioni"
       ],
       "last_run": {
-        "at": "2026-11-25T09:40:32.993761+00:00",
+        "at": "2026-12-02T18:57:51.279085+00:00",
         "year": 2025,
         "status": "SUCCESS"
       }
@@ -1362,7 +1362,7 @@
         "bdap_ni_azioni__mart_azioni_anno"
       ],
       "last_run": {
-        "at": "2026-11-25T09:47:49.572013+00:00",
+        "at": "2026-12-02T19:03:36.997802+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1586,7 +1586,7 @@
         "bdap_ni_indicatori__mart_indicatori_anno"
       ],
       "last_run": {
-        "at": "2026-11-25T09:49:44.643061+00:00",
+        "at": "2026-12-02T19:05:02.834554+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1734,7 +1734,7 @@
         "bdap_ni_obiettivi__mart_obiettivi_anno"
       ],
       "last_run": {
-        "at": "2026-11-25T09:56:04.523557+00:00",
+        "at": "2026-12-02T19:06:04.504147+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -1813,7 +1813,7 @@
         "bdap_ni_priorita__mart_priorita_anno"
       ],
       "last_run": {
-        "at": "2026-11-25T09:57:39.791924+00:00",
+        "at": "2026-12-02T19:06:42.879533+00:00",
         "year": 2025,
         "status": "SUCCESS"
       }
@@ -1940,7 +1940,7 @@
         "bdap_pagamenti_stato__mart_costo_debito_bilancio"
       ],
       "last_run": {
-        "at": "2026-11-25T09:59:25.936170+00:00",
+        "at": "2026-12-02T19:07:04.999178+00:00",
         "year": 2025,
         "status": "SUCCESS"
       }
@@ -2100,7 +2100,7 @@
         "bdap_rnd_entrate_articolo__mart_amministrazione"
       ],
       "last_run": {
-        "at": "2026-11-25T10:01:45.776742+00:00",
+        "at": "2026-12-02T19:08:17.896888+00:00",
         "year": 2025,
         "status": "SUCCESS"
       }
@@ -2286,7 +2286,7 @@
         "bdap_rnd_spese_capitolo__mart_amministrazione"
       ],
       "last_run": {
-        "at": "2026-11-25T10:03:45.042771+00:00",
+        "at": "2026-12-02T19:10:20.717786+00:00",
         "year": 2025,
         "status": "SUCCESS"
       }
@@ -2368,7 +2368,7 @@
         "bdap_rnd_spese_serie__mart_rnd_spese_amministrazione"
       ],
       "last_run": {
-        "at": "2026-11-25T10:03:58.514909+00:00",
+        "at": "2026-12-02T19:10:36.346583+00:00",
         "year": 2025,
         "status": "SUCCESS"
       }
@@ -2513,7 +2513,7 @@
         "bdap_saldi_stato__mart_avanzo_primario"
       ],
       "last_run": {
-        "at": "2026-11-25T10:04:06.883463+00:00",
+        "at": "2026-12-02T19:10:45.290817+00:00",
         "year": 2025,
         "status": "SUCCESS"
       }
@@ -2609,7 +2609,7 @@
         "bdap_spesa_statale_regionalizzata__mart_per_missione_regione"
       ],
       "last_run": {
-        "at": "2026-11-25T10:06:14.383789+00:00",
+        "at": "2026-12-02T19:13:00.535941+00:00",
         "year": 2023,
         "status": "SUCCESS"
       }
@@ -2691,7 +2691,7 @@
         "bdap_spese_stato__mart_investimenti_vs_corrente"
       ],
       "last_run": {
-        "at": "2026-11-25T10:06:29.004651+00:00",
+        "at": "2026-12-02T19:13:15.729400+00:00",
         "year": 2025,
         "status": "SUCCESS"
       }
