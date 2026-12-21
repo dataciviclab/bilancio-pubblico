@@ -104,8 +104,15 @@ pip install -r requirements.txt
 # Validare config
 make check
 
-# Eseguire tutte le pipeline
-make run
+# Eseguire tutte le pipeline (seeds + batch dataset)
+make run-all
+
+# Solo ultimo anno configurato per dataset (o lista: YEARS=2025,2024)
+make run-all YEARS=latest
+
+# Un solo layer (input del layer in locale)
+make run-clean
+make run-mart
 
 # Dashboard
 cd dashboard && streamlit run app.py
