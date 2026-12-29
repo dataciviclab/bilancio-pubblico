@@ -88,13 +88,13 @@ mart:
       years: [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]
   required_tables:
     - "mart_lb_spese_anno"
-    - "mart_vs_rendiconto"
+    - "mart_lb_vs_rendiconto"
   validate:
     table_rules:
       mart_lb_spese_anno:
         min_rows: 1
         primary_key: [anno]
-      mart_vs_rendiconto:
+      mart_lb_vs_rendiconto:
         min_rows: 1
         primary_key: [anno, missione]
 
