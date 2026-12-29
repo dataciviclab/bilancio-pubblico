@@ -1,16 +1,24 @@
 -- mart_trend_tributarie.sql — Trend entrate tributarie vs extra-tributarie
--- Domanda civica: quanto pesano le entrate tribuarie rispetto al totale?
--- Titolo I = Imposte dirette, Titolo II = Imposte indirette, ecc.
+-- Domanda civica: quanto pesano le entrate tributarie rispetto al totale?
+-- Titolo I = Entrate tributarie; Titolo II = Entrate extra-tributarie.
+-- Titoli III (alienazioni/riscossione crediti) e IV (accensione prestiti)
+-- confluiscono in altre_entrate_*: tributarie + extra_tributarie + altre_entrate = totale.
 
-WITH tributarie AS (
+WITH base AS (
     SELECT
         esercizio_finanziario AS anno,
-        -- Titolo I+II = entrate tributarie (imposte dirette + indirette)
-        SUM(CASE WHEN codice_titolo IN ('1', '2') THEN previsioni_definitive_cp ELSE 0 END)
+        SUM(CASE WHEN codice_titolo = '1' THEN previsioni_definitive_cp ELSE 0 END)
             AS tributarie_cp,
-        SUM(CASE WHEN codice_titolo IN ('1', '2') THEN previsioni_definitive_cs ELSE 0 END)
+        SUM(CASE WHEN codice_titolo = '1' THEN previsioni_definitive_cs ELSE 0 END)
             AS tributarie_cs,
-        -- Totale
+        SUM(CASE WHEN codice_titolo = '2' THEN previsioni_definitive_cp ELSE 0 END)
+            AS extra_tributarie_cp,
+        SUM(CASE WHEN codice_titolo = '2' THEN previsioni_definitive_cs ELSE 0 END)
+            AS extra_tributarie_cs,
+        SUM(CASE WHEN codice_titolo NOT IN ('1', '2') THEN previsioni_definitive_cp ELSE 0 END)
+            AS altre_entrate_cp,
+        SUM(CASE WHEN codice_titolo NOT IN ('1', '2') THEN previsioni_definitive_cs ELSE 0 END)
+            AS altre_entrate_cs,
         SUM(previsioni_definitive_cp) AS totale_cp,
         SUM(previsioni_definitive_cs) AS totale_cs
     FROM clean_input
@@ -31,7 +39,9 @@ SELECT
     CASE WHEN totale_cs = 0 THEN NULL
          ELSE ROUND(tributarie_cs / totale_cs, 4)
     END AS quota_tributarie_cs,
-    totale_cp - tributarie_cp AS extra_tributarie_cp,
-    totale_cs - tributarie_cs AS extra_tributarie_cs
-FROM tributarie
+    extra_tributarie_cp,
+    extra_tributarie_cs,
+    altre_entrate_cp,
+    altre_entrate_cs
+FROM base
 ORDER BY anno
